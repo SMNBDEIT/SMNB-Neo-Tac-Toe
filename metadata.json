@@ -1,0 +1,6 @@
+{
+  "name": "SMNB Neo-Tac-Toe",
+  "description": "A state-of-the-art Tic-Tac-Toe web application featuring Glassmorphism design and an unbeatable Minimax AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
